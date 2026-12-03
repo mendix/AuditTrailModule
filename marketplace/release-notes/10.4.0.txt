@@ -1,0 +1,1 @@
+We changed log descriptions to no longer claim the change date is in UTC. (Ticket 293700)
