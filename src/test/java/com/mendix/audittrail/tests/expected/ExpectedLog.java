@@ -154,7 +154,7 @@ public class ExpectedLog {
 		}
 		builder.append(" on ");
 		// Assuming we're not using US locale for testing
-		final SimpleDateFormat dateFormatter = new SimpleDateFormat("dd-MM-yyyy HH:mm:ss '(UTC)'");
+		final SimpleDateFormat dateFormatter = new SimpleDateFormat("dd-MM-yyyy HH:mm:ss");
 		dateFormatter.setTimeZone(TimeZone.getTimeZone("UTC"));
 
 		builder.append(dateFormatter.format(actualLogDateTime));
