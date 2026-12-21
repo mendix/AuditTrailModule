@@ -1,1 +1,2 @@
 We changed log descriptions to no longer claim the change date is in UTC. (Ticket 293700)
+We increased the length of the Member attribute of AuditTrail.ReferenceLogLine entity and of the LogObject attribute of AuditTrail.Log entity to accommodate for long entity and association names. This change will be applied to your database on startup. (Ticket 293147)
